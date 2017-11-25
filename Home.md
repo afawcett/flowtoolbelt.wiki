@@ -1,0 +1,39 @@
+Welcome to the Flow Toolbelt Wiki
+=================================
+
+The Flow Toolbelt is a managed package that is designed to increase the power of Flow by exposing it to platform areas currently not immediately accessible in a clicks not code way.
+
+- **Dynamic Flow API**, ability to define at runtime the Flow to run in Apex.
+- **Dynamic Flow Component**, can be used to display Flows dynamically while tracking user navigation and record edits. Additionally it allows Flow logic to interact with Lightning Experience features such as Utility Bar and associated API's to drive navigation to other records, pages, display notifications, popups and more all 100% declarative of course!
+- **Run Flows from Report Subscriptions**, when using the Report Subscribe feature, run a Flow when the report criteria is reached. Future.
+- **Run Flows during Sandbox Clone**, when using Sandbox cloning, run a flow to setup Sandbox configuration and data. Future.
+
+Dynamic Flow Component
+----------------------
+
+With this component you can enhance your Flows by making them contextual as the user navigates through Lightning Experience by placing the component in the Utility Bar. The Flow shown will automatically refresh as the user navigates. Further more you can enhance what your Flow does by sending popup message, navigating and utilising the Utility Bar in cool ways!
+
+**Usage:**
+- You can use this component on Record Pages and Utility Bar (future Lighting Actions support!)
+- You can use screen based Flows and Autolaunched Flows
+- Currently you can define a Flow per Standard or Custom Object (via a Dynamic Flow Component custom metadata)
+- Flows can define special output variables that tell the component to perform cool actions
+- Flows can be run automatically even when the Utility Bar is minimised
+- Flows can automatically pop open the Utility Bar
+- Flows can automatically highlight the Utility Bar icon to draw the users attention
+- Flows can send a number of navigation events to navigate to record, tab or refresh the current page
+- Flows can run other flows, you can chain flows!
+- Flows are rerun automatically when the record data on the page is changed
+
+**Input Parameters:**
+- **flowtb_record**, this must be defined and will receive the record displayed on the screen, fields populate will be per the current layout shown to the user. This must be an SObject variable type.
+
+**Output Parameters:**
+- **flowtb_event**, provide the name of a Lightning Experience event, such as c.force:showToast, see [here](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/ref_events.htm) for others. This should be String parameter. You may also need to use flowtb_param_xxxx parameters depending on the event.
+- **flowtb_param_xxxx**, where xxxx is the name of the event parameter applicable to the event defined above.
+- **flowtb_runFlow**, runs another flow when the current flow finishes
+- **flowtb_open_utility**, opens the utility bar! The type and value of this variable does not matter. Note that if the user did not have the utility bar open prior to this, the component automatically closes it when the user navigates away or a different flow is run.
+- **flowtb_minimize_utility**, minimise the utility bar!
+- **flowtb_utility_highlighted**, highlights the utility bar to draw the users attention. This will be automatically cleared when the user navigates away.
+
+
