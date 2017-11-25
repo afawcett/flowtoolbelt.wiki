@@ -39,4 +39,5 @@ With this component you can enhance your Flows by making them contextual as the 
 **Other Notes:**
 - Due to some current platform limitations, you must tell the component (via the applicable Dynamic Flow Component custom metadata record) if your flow is an Autolaunched flow. Further more if you are using flowtb_param_xxxx output variables, you must list these on the record.
 - If you use an Autolaunched flow and want to follow its execution by running a Screen based flow, just use the flowtb_runFlow output variable in the Autolaunched flow
+- Use the **Flow Factory** tab to create a small class in your org that supports the ability to dynamically create a Flow within Apex. This is only required if you are using Autolaunched Flows via the above component or you want to use the API in this package.
 
