@@ -30,10 +30,13 @@ With this component you can enhance your Flows by making them contextual as the 
 
 **Output Parameters:**
 - **flowtb_event**, provide the name of a Lightning Experience event, such as c.force:showToast, see [here](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/ref_events.htm) for others. This should be String parameter. You may also need to use flowtb_param_xxxx parameters depending on the event.
-- **flowtb_param_xxxx**, where xxxx is the name of the event parameter applicable to the event defined above.
+- **flowtb_param_xxxx**, where xxxx is the name of the event parameter applicable to the event defined above. For the c.force.showToast event, create two variables, flowtb_param_title and flowtb_param_message.
 - **flowtb_runFlow**, runs another flow when the current flow finishes
 - **flowtb_open_utility**, opens the utility bar! The type and value of this variable does not matter. Note that if the user did not have the utility bar open prior to this, the component automatically closes it when the user navigates away or a different flow is run.
 - **flowtb_minimize_utility**, minimise the utility bar!
 - **flowtb_utility_highlighted**, highlights the utility bar to draw the users attention. This will be automatically cleared when the user navigates away.
 
+**Other Notes:**
+- Due to some current platform limitations, you must tell the component (via the applicable Dynamic Flow Component custom metadata record) if your flow is an Autolaunched flow. Further more if you are using flowtb_param_xxxx output variables, you must list these on the record.
+- If you use an Autolaunched flow and want to follow its execution by running a Screen based flow, just use the flowtb_runFlow output variable in the Autolaunched flow
 
