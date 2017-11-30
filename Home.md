@@ -3,7 +3,7 @@ Welcome to the Flow Toolbelt Wiki
 
 The Flow Toolbelt is a managed package that is designed to increase the power of Flow by exposing it to platform areas currently not immediately accessible in a clicks not code way.
 
-- **Dynamic Flow Component**, can be used to display Flows dynamically while tracking user navigation and record edits. Additionally it allows Flow logic to interact with Lightning Experience features such as Utility Bar and associated API's to drive navigation to other records, pages, display notifications, popups and more all 100% declarative of course!
+- **Dynamic Flow Component**, can be used to display Flows dynamically while tracking user navigation and record edits. Additionally it allows Flow logic to interact with Lightning Experience features such as Utility Bar and associated API's to drive navigation to other records, pages, display notifications, popups and more, all 100% declarative of course!
 - **Run Flows from Report Subscriptions**, when using the Report Subscribe feature, run a Flow when the report criteria is reached. Future.
 - **Run Flows during Sandbox Clone**, when using Sandbox cloning, run a flow to setup Sandbox configuration and data. Future.
 - **Run Flows from Lighting Actions**, add custom Lightning Actions or Lightning Action Overrides that utilize Flow - Future.
